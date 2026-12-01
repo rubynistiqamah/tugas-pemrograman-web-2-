@@ -19,3 +19,5 @@ Route::delete('/lagu/{lagu}/edit', [LaguController::class, 'destroy'])->name('la
 Route::get('/penyanyi', [PenyanyiController::class, 'index'])->name('penyanyi.index');
 Route::get('/penyanyi/create', [PenyanyiController::class, 'create'])->name('penyanyi.create');
 Route::post('/penyanyi', [PenyanyiController::class, 'store'])->name('penyanyi.store');
+Route::get('/penyanyi/{penyanyi}/edit', [PenyanyiController::class, 'edit'])->name('penyanyi.edit');
+Route::put('/penyanyi/{penyanyi}', [PenyanyiController::class, 'update'])->name('penyanyi.update');

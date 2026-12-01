@@ -10,32 +10,38 @@
         </div>
     @endif
 
-    <a class="btn btn-primary mb-3" href="{{ route('penyanyi.create') }}">Tambah Data Penyanyi</a> 
+    <a class="btn btn-primary mb-3" href="{{ route('penyanyi.create') }}">Tambah Data Penyanyi</a>
 
-    <table class="table table-bordered border-dark table-hover">
-        <thead>
-            <tr>
-                <th>No</th>
-                <th>Nama</th>
-                <th>Negara</th>
-                <th>Genre Utama</th>
-                <th>Tahun Debut</th>
-                <th>Bio</th>
-            </tr>
-        </thead>
-        <tbody>
-            @foreach ($penyanyis as $penyanyi)
-                <tr>
-                    <td>{{ $loop->iteration }}</td>
-                    <td>{{ $penyanyi->nama }}</td>
-                    <td>{{ $penyanyi->negara }}</td>
-                    <td>{{ $penyanyi->genre_utama }}</td>
-                    <td>{{ $penyanyi->tahun_debut }}</td>
-                    <td>{{ Str::limit($penyanyi->bio, 50) }}</td>
-
+    <div class="table-responsive">
+        <table class="table table-bordered border-dark table-hover align-middle">
+            <thead>
+                <tr class="text-nowrap">
+                    <th>No</th>
+                    <th>Nama</th>
+                    <th>Negara</th>
+                    <th>Genre Utama</th>
+                    <th>Tahun Debut</th>
+                    <th>Bio</th>
+                    <th>Aksi</th>
                 </tr>
-            @endforeach
-        </tbody>
-    </table>
+            </thead>
+            <tbody>
+                @foreach ($penyanyis as $penyanyi)
+                    <tr class="text-nowrap">
+                        <td>{{ $loop->iteration }}</td>
+                        <td>{{ $penyanyi->nama }}</td>
+                        <td>{{ $penyanyi->negara }}</td>
+                        <td>{{ $penyanyi->genre_utama }}</td>
+                        <td>{{ $penyanyi->tahun_debut }}</td>
+                        <td>{{ Str::limit($penyanyi->bio, 30) ?: '-' }}</td>
+                        <td>
+                            <a class="btn btn-warning btn-sm" href="{{ route('penyanyi.edit', $penyanyi) }}">Edit</a>
+                        </td>
+                    </tr>
+                @endforeach
+            </tbody>
+        </table>
+        </table>
+    </div>
 
 </x-app>
