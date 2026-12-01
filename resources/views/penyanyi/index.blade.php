@@ -10,6 +10,8 @@
         </div>
     @endif
 
+    <a class="btn btn-primary mb-3" href="{{ route('penyanyi.create') }}">Tambah Data Penyanyi</a> 
+
     <table class="table table-bordered border-dark table-hover">
         <thead>
             <tr>
@@ -18,7 +20,7 @@
                 <th>Negara</th>
                 <th>Genre Utama</th>
                 <th>Tahun Debut</th>
-                <th>Jumlah Album</th>
+                <th>Bio</th>
             </tr>
         </thead>
         <tbody>
@@ -29,7 +31,8 @@
                     <td>{{ $penyanyi->negara }}</td>
                     <td>{{ $penyanyi->genre_utama }}</td>
                     <td>{{ $penyanyi->tahun_debut }}</td>
-                    <td>{{ $penyanyi->albums_count }} Album</td>
+                    <td>{{ Str::limit($penyanyi->bio, 50) }}</td>
+
                 </tr>
             @endforeach
         </tbody>
