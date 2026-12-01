@@ -91,7 +91,7 @@ class LaguController extends Controller
      */
     public function update(Request $request, Lagu $lagu)
     {
-          $validated = $request->validate([
+        $validated = $request->validate([
             'judul'  => 'required|string',
             'artis'  => 'required|string',
             'album'  => 'required|string',
