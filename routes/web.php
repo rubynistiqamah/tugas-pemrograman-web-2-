@@ -1,12 +1,12 @@
 <?php
 
 use App\Http\Controllers\LaguController;
+use App\Http\Controllers\PenyanyiController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     return to_route('lagu.index');
 });
-
 
 Route::get('/lagu', [LaguController::class, 'index'])->name('lagu.index');
 Route::get('/lagu/create', [LaguController::class, 'create'])->name('lagu.create');
@@ -16,7 +16,4 @@ Route::get('/lagu/{lagu}/edit', [LaguController::class, 'edit'])->name('lagu.edi
 Route::put('/lagu/{lagu}/edit', [LaguController::class, 'update'])->name('lagu.update');
 Route::delete('/lagu/{lagu}/edit', [LaguController::class, 'destroy'])->name('lagu.destroy');
 
-Route::get('/', function () {
-    return to_route('lagu.index');
-});
-
+Route::get('/penyanyi', [PenyanyiController::class, 'index'])->name('penyanyi.index');

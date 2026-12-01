@@ -11,6 +11,18 @@
 
 <body>
 
+    <nav class="navbar navbar-expand bg-light">
+        <div class="container">
+            <span class="navbar-brand">Playlist Lagu</span>
+            <div class="navbar-nav">
+                <a class="nav-link {{ request()->routeIs('lagu.*') ? 'active' : '' }}"
+                    href="{{ route('lagu.index') }}">Lagu</a>
+                <a class="nav-link {{ request()->routeIs('penyanyi.*') ? 'active' : '' }}"
+                    href="{{ route('penyanyi.index') }}">Penyanyi</a>
+            </div>
+        </div>
+    </nav>
+
     <div class="bg-primary py-5 text-center text-white">
         <h1 class="fw-bold">{{ $title }}</h1>
     </div>
