@@ -12,7 +12,7 @@
     <a class="btn btn-primary mb-3" href="{{ route('album.create') }}">Tambah Data Album</a>
 
     <div class="table-responsive">
-        <table class="table table-bordered border-dark table-hover align-middle">
+        <table id="example" class="table table-bordered border-dark table-hover align-middle">
             <thead>
                 <tr class="text-nowrap">
                     <th>No</th>

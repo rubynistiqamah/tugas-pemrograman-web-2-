@@ -13,7 +13,7 @@
     <a class="btn btn-primary mb-3" href="{{ route('penyanyi.create') }}">Tambah Data Penyanyi</a>
 
     <div class="table-responsive">
-        <table class="table table-bordered border-dark table-hover align-middle">
+    <table id="example" class="table table-bordered border-dark table-hover align-middle">
             <thead>
                 <tr class="text-nowrap">
                     <th>No</th>

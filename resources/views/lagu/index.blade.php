@@ -13,7 +13,7 @@
     <a class="btn btn-primary my-3 py-2" href="{{ route('lagu.create') }}
     ">Tambah Data Lagu</a>
 
-    <table class="table  table-bordered border-dark table-hover">
+    <table id="example" class="table  table-bordered border-dark table-hover">
         <thead>
             <tr>
                 <th>No</th>
