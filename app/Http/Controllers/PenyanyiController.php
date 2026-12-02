@@ -108,12 +108,25 @@ class PenyanyiController extends Controller
     }
     
     /**
-     * Remove the specified resource from storage.
-     */
-    public function destroy(Penyanyi $penyanyi)
+     * Display the specified resource.
+    */
+    public function show(Penyanyi $penyanyi)
     {
-        $penyanyi->delete();
-
-        return to_route('penyanyi.index')->withSuccess('Data Penyanyi Berhasil Dihapus');
-    }
+        $penyanyi->load('albums');
+        
+        return view('penyanyi.show', [
+            'title'    => 'Detail Penyanyi ' . $penyanyi->nama,
+            'penyanyi' => $penyanyi,
+            ]);
+            }
+            /**
+             * Remove the specified resource from storage.
+             */
+            public function destroy(Penyanyi $penyanyi)
+            {
+                $penyanyi->delete();
+        
+                return to_route('penyanyi.index')->withSuccess('Data Penyanyi Berhasil Dihapus');
+            }
+            
 }

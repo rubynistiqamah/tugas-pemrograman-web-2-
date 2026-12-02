@@ -36,6 +36,7 @@
                         <td>{{ Str::limit($penyanyi->bio, 30) ?: '-' }}</td>
                         <td>
                             <a class="btn btn-warning btn-sm" href="{{ route('penyanyi.edit', $penyanyi) }}">Edit</a>
+                            <a class="btn btn-info btn-sm" href="{{ route('penyanyi.show', $penyanyi) }}">Detail</a>
                             <form action="{{ route('penyanyi.destroy', $penyanyi) }}" method="POST" class="d-inline">
                                 @csrf
                                 @method('delete')

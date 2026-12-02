@@ -20,5 +20,6 @@ Route::get('/penyanyi', [PenyanyiController::class, 'index'])->name('penyanyi.in
 Route::get('/penyanyi/create', [PenyanyiController::class, 'create'])->name('penyanyi.create');
 Route::post('/penyanyi', [PenyanyiController::class, 'store'])->name('penyanyi.store');
 Route::get('/penyanyi/{penyanyi}/edit', [PenyanyiController::class, 'edit'])->name('penyanyi.edit');
-Route::put('/penyanyi/{penyanyi}', [PenyanyiController::class, 'update'])->name('penyanyi.update');
+Route::get('/penyanyi/{penyanyi}', [PenyanyiController::class, 'show'])->name('penyanyi.show');
 Route::delete('/penyanyi/{penyanyi}', [PenyanyiController::class, 'destroy'])->name('penyanyi.destroy');
+Route::put('/penyanyi/{penyanyi}', [PenyanyiController::class, 'update'])->name('penyanyi.update');
