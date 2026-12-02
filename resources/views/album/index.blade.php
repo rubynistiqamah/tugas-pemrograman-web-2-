@@ -9,6 +9,7 @@
             {{ session('success') }}
         </div>
     @endif
+    <a class="btn btn-primary mb-3" href="{{ route('album.create') }}">Tambah Data Album</a>
 
     <div class="table-responsive">
         <table class="table table-bordered border-dark table-hover align-middle">
@@ -22,6 +23,7 @@
                     <th>Label</th>
                     <th>Jumlah Track</th>
                     <th>Durasi (menit)</th>
+                    <th>Deskripsi</th>
                 </tr>
             </thead>
             <tbody>
@@ -35,6 +37,7 @@
                         <td>{{ $album->label }}</td>
                         <td>{{ $album->jumlah_track }}</td>
                         <td>{{ $album->durasi_total }}</td>
+                        <td>{{ Str::limit($album->deskripsi, 30) ?: '-' }}</td>
                     </tr>
                 @endforeach
             </tbody>
