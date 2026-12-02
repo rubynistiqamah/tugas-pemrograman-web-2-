@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\AlbumController;
 use App\Http\Controllers\LaguController;
 use App\Http\Controllers\PenyanyiController;
 use Illuminate\Support\Facades\Route;
@@ -23,3 +24,5 @@ Route::get('/penyanyi/{penyanyi}/edit', [PenyanyiController::class, 'edit'])->na
 Route::get('/penyanyi/{penyanyi}', [PenyanyiController::class, 'show'])->name('penyanyi.show');
 Route::delete('/penyanyi/{penyanyi}', [PenyanyiController::class, 'destroy'])->name('penyanyi.destroy');
 Route::put('/penyanyi/{penyanyi}', [PenyanyiController::class, 'update'])->name('penyanyi.update');
+
+Route::get('/album', [AlbumController::class, 'index'])->name('album.index');

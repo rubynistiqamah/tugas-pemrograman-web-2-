@@ -19,6 +19,8 @@
                     href="{{ route('lagu.index') }}">Lagu</a>
                 <a class="nav-link {{ request()->routeIs('penyanyi.*') ? 'active' : '' }}"
                     href="{{ route('penyanyi.index') }}">Penyanyi</a>
+                <a class="nav-link {{ request()->routeIs('album.*') ? 'active' : '' }}"
+                    href="{{ route('album.index') }}">Album</a>
             </div>
         </div>
     </nav>
