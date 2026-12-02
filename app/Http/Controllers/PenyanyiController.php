@@ -106,4 +106,14 @@ class PenyanyiController extends Controller
 
         return to_route('penyanyi.index')->withSuccess('Data Penyanyi Berhasil Diubah');
     }
+    
+    /**
+     * Remove the specified resource from storage.
+     */
+    public function destroy(Penyanyi $penyanyi)
+    {
+        $penyanyi->delete();
+
+        return to_route('penyanyi.index')->withSuccess('Data Penyanyi Berhasil Dihapus');
+    }
 }
