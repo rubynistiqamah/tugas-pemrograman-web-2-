@@ -41,6 +41,12 @@
                         <td>{{ Str::limit($album->deskripsi, 30) ?: '-' }}</td>
                         <td>
                             <a class="btn btn-warning btn-sm" href="{{ route('album.edit', $album) }}">Edit</a>
+                            <form action="{{ route('album.destroy', $album) }}" method="POST" class="d-inline">
+                                @csrf
+                                @method('delete')
+                                <button type="submit" class="btn btn-danger btn-sm"
+                                    onclick="return confirm('Yakin hapus album ini?')">Delete</button>
+                            </form>
                         </td>
                     </tr>
                 @endforeach

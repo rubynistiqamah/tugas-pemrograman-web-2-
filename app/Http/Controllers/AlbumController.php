@@ -134,4 +134,14 @@ class AlbumController extends Controller
 
         return to_route('album.index')->withSuccess('Data Album Berhasil Diubah');
     }
+    
+    /**
+     * Remove the specified resource from storage.
+     */
+    public function destroy(Album $album)
+    {
+        $album->delete();
+
+        return to_route('album.index')->withSuccess('Data Album Berhasil Dihapus');
+    }
 }
