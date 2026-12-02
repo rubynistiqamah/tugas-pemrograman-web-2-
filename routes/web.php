@@ -28,3 +28,5 @@ Route::put('/penyanyi/{penyanyi}', [PenyanyiController::class, 'update'])->name(
 Route::get('/album', [AlbumController::class, 'index'])->name('album.index');
 Route::get('/album/create', [AlbumController::class, 'create'])->name('album.create');
 Route::post('/album', [AlbumController::class, 'store'])->name('album.store');
+Route::get('/album/{album}/edit', [AlbumController::class, 'edit'])->name('album.edit');
+Route::put('/album/{album}', [AlbumController::class, 'update'])->name('album.update');

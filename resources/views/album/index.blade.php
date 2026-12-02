@@ -24,6 +24,7 @@
                     <th>Jumlah Track</th>
                     <th>Durasi (menit)</th>
                     <th>Deskripsi</th>
+                    <th>Aksi</th>
                 </tr>
             </thead>
             <tbody>
@@ -38,6 +39,9 @@
                         <td>{{ $album->jumlah_track }}</td>
                         <td>{{ $album->durasi_total }}</td>
                         <td>{{ Str::limit($album->deskripsi, 30) ?: '-' }}</td>
+                        <td>
+                            <a class="btn btn-warning btn-sm" href="{{ route('album.edit', $album) }}">Edit</a>
+                        </td>
                     </tr>
                 @endforeach
             </tbody>
