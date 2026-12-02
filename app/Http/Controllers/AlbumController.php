@@ -144,4 +144,17 @@ class AlbumController extends Controller
 
         return to_route('album.index')->withSuccess('Data Album Berhasil Dihapus');
     }
+    
+    /**
+     * Display the specified resource.
+     */
+    public function show(Album $album)
+    {
+        $album->load('penyanyi');
+
+        return view('album.show', [
+            'title' => 'Detail Album ' . $album->judul,
+            'album' => $album,
+        ]);
+    }
 }

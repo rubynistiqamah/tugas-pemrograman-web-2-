@@ -31,3 +31,4 @@ Route::post('/album', [AlbumController::class, 'store'])->name('album.store');
 Route::get('/album/{album}/edit', [AlbumController::class, 'edit'])->name('album.edit');
 Route::put('/album/{album}', [AlbumController::class, 'update'])->name('album.update');
 Route::delete('/album/{album}', [AlbumController::class, 'destroy'])->name('album.destroy');
+Route::get('/album/{album}', [AlbumController::class, 'show'])->name('album.show');
